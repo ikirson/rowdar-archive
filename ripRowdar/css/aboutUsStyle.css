@@ -1,0 +1,169 @@
+* {
+    margin: 0 0 0 0;
+
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+
+    background-color: rgb(41, 45, 48);
+}
+
+header {
+    width: 100%;
+    background-color: rgb(67, 93, 110);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aboutUsText {
+    padding-right: 1rem;
+}
+
+.headerContainer {
+    display: flex;
+    flex-direction: row;
+}
+
+header h1 {
+    font-size: 2rem;
+
+    padding: 0.5rem 0 0.5rem 0.5rem;
+}
+header h6{
+    font-size: 2rem;
+    padding: 0.5rem 0 0.5rem 0.5rem;
+
+}
+
+.bold {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+h2 {
+    font-weight: 300;
+}
+
+h3 {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+p {
+    font-size: 1.3rem;
+    margin-top: .25rem;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: auto;
+    padding: 1rem;
+}
+
+.ourGoal {
+    display: flex;
+    flex-direction: column;
+    padding-left: 1rem;
+    padding-right: 2rem;
+    width: 40%;
+}
+
+.aboutUsImage {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.aboutUsImageContainer {
+    width: 60%;
+}
+
+.patenters{
+    margin-top: .25rem;
+    margin-left: .15rem;
+    line-height: 1.6;
+    font-size: 1.3rem;
+    list-style: circle;
+}
+
+@media (max-width: 1200px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 800px) {
+    main {
+        flex-direction: column;
+    }
+    .aboutUsImageContainer {
+        width: 100%;
+    }
+    .ourGoal {
+        width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    main {
+        flex-direction: column;
+    }
+    .aboutUsImageContainer {
+        width: 90%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .ourGoal {
+        margin: 0;
+        padding: 0;
+        margin-top: 1rem;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 2rem;
+        text-align: center;
+    }
+    .patenters{
+        text-align: left;
+    }
+    .headerContainer{
+        width: 100%;
+    }
+    body{
+        width: 100%;
+    }
+    html{
+        width: 100%;
+    }
+    .aboutUsImageContainer{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    .headerContainer{
+        flex-direction: column;
+    }
+    .headerContainer h1{
+        font-size: 2.5rem;
+        padding-bottom: .1rem;
+    }
+    .headerContainer h6{
+        font-size: 1.5rem;
+        padding-left: .5rem;
+        padding-bottom: .9rem;
+    }
+}
